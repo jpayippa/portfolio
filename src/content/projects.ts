@@ -22,7 +22,7 @@ export const projects: Project[] = [
   {
     id: "church-site",
     title: "St. Shmuni Church website",
-    context: "Website",
+    context: "Volunteer project",
     summary:
       "The website for St. Shmuni Syriac Orthodox Church in Windsor. Every piece of content is editable from a CMS, pages are available in English and Malayalam, and it works well on phones. It's self-hosted and served through a Cloudflare tunnel.",
     stack: ["Next.js", "Payload CMS", "TypeScript", "Cloudflare Tunnel"],
@@ -69,7 +69,6 @@ export const projects: Project[] = [
     summary:
       "An AI assistant that answers questions about Western using the university's own web pages. I led the backend: fine-tuning Mistral 7B, building the retrieval pipeline, and serving it from Google Cloud.",
     stack: ["Python", "Mistral 7B", "RAG", "Vertex AI", "Node.js"],
-    href: "https://github.com/jpayippa/WE.AI",
   },
   {
     id: "this-site",
