@@ -18,12 +18,11 @@ export const projects: Project[] = [
     summary:
       "A self-hosted app for tracking what the family's cars cost. Version 2 reads receipts with AI, falling back to Tesseract OCR, and handles multi-page receipts, PDFs and phone photos. It flags duplicates, forecasts spending against a budget, converts US receipts to Canadian dollars at the Bank of Canada rate for that day, and keeps an edit history. It runs on my home server, reachable over Tailscale.",
     stack: ["React", "Vite", "Tailwind", "FastAPI", "SQLite", "Tesseract OCR"],
-    href: "https://github.com/jpayippa/FuelLedger",
   },
   {
     id: "church-site",
     title: "St. Shmuni Church website",
-    context: "Volunteer project",
+    context: "Website",
     summary:
       "The website for St. Shmuni Syriac Orthodox Church in Windsor. Every piece of content is editable from a CMS, pages are available in English and Malayalam, and it works well on phones. It's self-hosted and served through a Cloudflare tunnel.",
     stack: ["Next.js", "Payload CMS", "TypeScript", "Cloudflare Tunnel"],

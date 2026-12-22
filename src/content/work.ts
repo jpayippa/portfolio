@@ -1,5 +1,5 @@
 export const workIntro =
-  "Since March 2026 I've been a developer at Universal Fabricating North America, building the internal apps the plant runs on, the reports and dashboards finance works from, and leading IT projects. Most of it connects to the company's ERP, so the shop floor and the office see the same numbers.";
+  "Since March 2026 I've been a developer at Universal Fabricating North America, writing the internal software the plant runs on. Most of it connects to the company's ERP, so the shop floor and the office see the same numbers. I also build reports and dashboards for finance and lead IT-related projects.";
 
 export type WorkItem = { id: string; title: string; summary: string };
 
@@ -33,7 +33,6 @@ export const work: WorkItem[] = [
   {
     id: "it-projects",
     title: "IT projects",
-    summary:
-      "Leading IT projects from planning through rollout, alongside the people who use them.",
+    summary: "Leading IT-related projects.",
   },
 ];
