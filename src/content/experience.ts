@@ -14,7 +14,7 @@ export const experience: Role[] = [
     title: "IT Developer",
     org: "Universal Fabricating North America",
     start: "2026-03",
-    note: "Building the plant's internal software: scheduling, production tracking, displays and kiosks.",
+    note: "Building internal apps for the plant, reports and dashboards for finance, and leading IT projects.",
   },
   {
     id: "western",

@@ -28,7 +28,7 @@ export function Projects() {
                 </div>
                 {p.href ? (
                   <a href={p.href} className="text-link mt-4 inline-flex items-center gap-1.5">
-                    View source <ChevronIcon className="h-[0.7em]" />
+                    {p.hrefLabel ?? "View source"} <ChevronIcon className="h-[0.7em]" />
                   </a>
                 ) : null}
               </div>
