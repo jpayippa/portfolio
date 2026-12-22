@@ -21,7 +21,7 @@ export function RevealOnView({ children }: { children: ReactNode }) {
           observer.disconnect();
         }
       },
-      { threshold: 0.35 },
+      { rootMargin: "0px 0px -15% 0px" },
     );
     observer.observe(el);
     return () => observer.disconnect();
