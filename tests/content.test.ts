@@ -35,6 +35,15 @@ describe("site content", () => {
     }
   });
 
+  it("only labels project links that exist", () => {
+    for (const p of projects) {
+      if (p.hrefLabel !== undefined) {
+        expect(p.href).toBeTruthy();
+        expect(p.hrefLabel.trim()).not.toBe("");
+      }
+    }
+  });
+
   it("has no empty text", () => {
     const strings = [
       ...story,
